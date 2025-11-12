@@ -1,0 +1,5 @@
+server:
+  port: "8080"
+
+database:
+  dsn: "host=localhost user=user password=password dbname=qa_db port=5433 sslmode=disable"
